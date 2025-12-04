@@ -1,0 +1,66 @@
+---
+---
+<header class="bg-dark/95 backdrop-blur-sm fixed w-full z-40 top-0 border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <!-- Logo -->
+      <div class="flex-shrink-0 flex items-center">
+        <a href="/" class="text-2xl font-bold text-white flex items-center gap-2">
+          <span class="text-secondary text-3xl">✦</span>
+          PREMIUM <span class="font-light text-gray-300">ODONTO</span>
+        </a>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#tratamento" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium transition-colors">Tratamento</a>
+        <a href="#beneficios" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium transition-colors">Benefícios</a>
+        <a href="#depoimentos" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium transition-colors">Depoimentos</a>
+        <a href="#faq" class="text-gray-300 hover:text-white px-3 py-2 text-sm font-medium transition-colors">Dúvidas</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="hidden md:flex items-center">
+        <a 
+          href="https://wa.me/5511999999999" 
+          target="_blank"
+          class="bg-secondary hover:bg-blue-600 text-white px-6 py-2.5 rounded-full font-medium transition-all shadow-lg hover:shadow-blue-500/20"
+        >
+          Agendar Avaliação
+        </a>
+      </div>
+
+      <!-- Mobile menu button -->
+      <div class="md:hidden flex items-center">
+        <button type="button" id="mobile-menu-btn" class="text-gray-300 hover:text-white p-2">
+          <span class="sr-only">Abrir menu</span>
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-dark border-t border-white/10">
+    <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+      <a href="#tratamento" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800">Tratamento</a>
+      <a href="#beneficios" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800">Benefícios</a>
+      <a href="#depoimentos" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800">Depoimentos</a>
+      <a href="#faq" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-gray-800">Dúvidas</a>
+      <a href="https://wa.me/5511999999999" class="block px-3 py-2 rounded-md text-base font-medium text-secondary hover:text-white font-bold">Agendar Avaliação</a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  if (btn && menu) {
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  }
+</script>

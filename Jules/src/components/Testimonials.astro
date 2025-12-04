@@ -1,0 +1,57 @@
+---
+const testimonials = [
+  {
+    name: "Mariana R.",
+    text: "Desde a primeira consulta, senti que estava em boas mãos. Toda a equipe foi incrivelmente atenciosa. Hoje, olho no espelho e vejo um sorriso que nunca imaginei ser possível.",
+    role: "Paciente de Implante"
+  },
+  {
+    name: "Carlos S.",
+    text: "Eu tinha muito medo de dentista, mas o procedimento foi super tranquilo e sem dor. A recuperação foi mais rápida do que eu esperava. Recomendo de olhos fechados!",
+    role: "Paciente de Prótese"
+  },
+  {
+    name: "Fernanda L.",
+    text: "O atendimento é diferenciado e o resultado ficou perfeito. Meus dentes parecem naturais e minha autoconfiança voltou com tudo. Obrigada equipe Premium!",
+    role: "Paciente de Estética"
+  }
+];
+---
+<section id="depoimentos" class="py-20 bg-gray-900">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">O que dizem nossos <span class="text-secondary">Pacientes</span></h2>
+      <p class="text-gray-400">Histórias reais de sorrisos transformados.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {testimonials.map(t => (
+        <div class="bg-dark p-8 rounded-2xl border border-gray-800 relative">
+          <!-- Quote Icon -->
+          <div class="absolute -top-4 -left-4 w-10 h-10 bg-secondary rounded-full flex items-center justify-center">
+             <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+               <path d="M14.017 21L14.017 18C14.017 16.896 14.321 15.923 14.929 15.081C15.537 14.239 16.29 13.565 17.188 13.059C17.65 12.809 18.067 12.505 18.438 12.146C18.809 11.787 19.049 11.361 19.158 10.868L19.168 10.832L19.177 10.796C19.349 10.05 19.244 9.387 18.862 8.807C18.48 8.227 17.842 7.937 16.948 7.937C16.368 7.937 15.828 8.083 15.328 8.375C14.828 8.667 14.453 9.073 14.203 9.593L13.781 10.437L12.046 9.421L12.421 8.531C12.879 7.426 13.639 6.468 14.703 5.656C15.767 4.844 17.068 4.438 18.605 4.438C20.376 4.438 21.783 5.042 22.826 6.25C23.869 7.458 24.22 9.01 23.879 10.906C23.504 12.864 22.441 14.677 20.691 16.344C18.941 18.01 16.716 19.562 14.017 21ZM5.016 21L5.016 18C5.016 16.896 5.32 15.923 5.928 15.081C6.536 14.239 7.289 13.565 8.187 13.059C8.649 12.809 9.066 12.505 9.437 12.146C9.808 11.787 10.048 11.361 10.157 10.868L10.167 10.832L10.176 10.796C10.348 10.05 10.243 9.387 9.861 8.807C9.479 8.227 8.841 7.937 7.947 7.937C7.367 7.937 6.827 8.083 6.327 8.375C5.827 8.667 5.452 9.073 5.202 9.593L4.78 10.437L3.045 9.421L3.42 8.531C3.878 7.426 4.638 6.468 5.702 5.656C6.766 4.844 8.067 4.438 9.604 4.438C11.375 4.438 12.782 5.042 13.825 6.25C14.868 7.458 15.219 9.01 14.878 10.906C14.503 12.864 13.44 14.677 11.69 16.344C9.94 18.01 7.715 19.562 5.016 21Z" />
+             </svg>
+          </div>
+          
+          <div class="mb-6">
+            <div class="flex text-yellow-400 mb-2">
+              {"★★★★★".split("").map(star => <span>{star}</span>)}
+            </div>
+            <p class="text-gray-300 italic">"{t.text}"</p>
+          </div>
+          
+          <div class="flex items-center">
+            <div class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center text-white font-bold mr-3">
+              {t.name[0]}
+            </div>
+            <div>
+              <p class="text-white font-bold">{t.name}</p>
+              <p class="text-sm text-secondary">{t.role}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

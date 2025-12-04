@@ -1,0 +1,64 @@
+---
+const benefits = [
+  {
+    title: "Recuperação Rápida",
+    description: "Técnicas modernas que aceleram a cicatrização, permitindo que você retome sua rotina em pouco tempo.",
+    icon: "clock"
+  },
+  {
+    title: "Menos Desconforto",
+    description: "Procedimentos minimamente invasivos garantem um pós-operatório muito mais tranquilo e sem dor.",
+    icon: "shield"
+  },
+  {
+    title: "Estética Superior",
+    description: "Dentes com aparência natural que harmonizam com seu rosto e devolvem a beleza do seu sorriso.",
+    icon: "sparkles"
+  },
+  {
+    title: "Durabilidade",
+    description: "Implantes feitos com materiais de titânio biocompatível projetados para durar muitos anos.",
+    icon: "diamond"
+  }
+];
+---
+
+<section id="beneficios" class="py-20 bg-dark relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Por que escolher o <span class="text-secondary">Implante Premium</span>?</h2>
+      <p class="text-gray-400 max-w-2xl mx-auto">Descubra as vantagens de optar por um tratamento de excelência que valoriza seu bem-estar e seu tempo.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {benefits.map(benefit => (
+        <div class="bg-gray-800/50 p-8 rounded-2xl border border-white/5 hover:border-secondary/50 transition-all duration-300 hover:-translate-y-2 group">
+          <div class="w-14 h-14 bg-blue-900/30 rounded-xl flex items-center justify-center mb-6 group-hover:bg-secondary transition-colors">
+            {benefit.icon === 'clock' && (
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            )}
+            {benefit.icon === 'shield' && (
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            )}
+            {benefit.icon === 'sparkles' && (
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+              </svg>
+            )}
+             {benefit.icon === 'diamond' && (
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary group-hover:text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            )}
+          </div>
+          <h3 class="text-xl font-bold text-white mb-3">{benefit.title}</h3>
+          <p class="text-gray-400 leading-relaxed">{benefit.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

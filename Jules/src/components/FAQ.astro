@@ -1,0 +1,47 @@
+---
+const faqs = [
+  {
+    question: "O implante dentário dói?",
+    answer: "Não. O procedimento é realizado com anestesia local potente, garantindo que você não sinta dor durante a cirurgia. O pós-operatório costuma ser tranquilo, com desconforto controlado por medicação."
+  },
+  {
+    question: "Quanto tempo dura o tratamento?",
+    answer: "O tempo varia de acordo com cada caso. Em situações favoráveis, é possível realizar a carga imediata (dentes fixos em até 72h). Em outros casos, aguarda-se a osseointegração (3 a 6 meses)."
+  },
+  {
+    question: "Existe rejeição ao implante?",
+    answer: "Não existe rejeição do organismo ao titânio, material do qual o implante é feito. O que pode ocorrer, raramente, é uma falha na osseointegração, geralmente associada a fatores como tabagismo ou diabetes não controlada."
+  },
+  {
+    question: "Qual o valor do implante?",
+    answer: "O valor depende da complexidade do caso, quantidade de implantes e tipo de prótese. Por normas do CRO, não podemos divulgar preços sem avaliação. Agende sua consulta para um orçamento personalizado."
+  }
+];
+---
+
+<section id="faq" class="py-20 bg-gray-900">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Perguntas <span class="text-secondary">Frequentes</span></h2>
+      <p class="text-gray-400">Tire suas dúvidas sobre o tratamento.</p>
+    </div>
+
+    <div class="space-y-4">
+      {faqs.map((faq, index) => (
+        <div class="border border-gray-700 rounded-lg overflow-hidden">
+          <details class="group bg-dark">
+            <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-6 text-white hover:bg-gray-800 transition-colors">
+              <span>{faq.question}</span>
+              <span class="transition group-open:rotate-180">
+                <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <div class="text-gray-400 p-6 pt-0 leading-relaxed border-t border-gray-800">
+              {faq.answer}
+            </div>
+          </details>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
